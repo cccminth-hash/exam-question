@@ -1575,51 +1575,6 @@
     "needs_review": true
   },
   {
-    "id": "114-2-123",
-    "source": "114-2",
-    "type": "multiple_choice",
-    "question": "一般電瓶充滿電時，電解液比重應為 (1)0.860 至 0.880",
-    "options": {
-      "A": "",
-      "B": "",
-      "C": "",
-      "D": ""
-    },
-    "answer": "",
-    "subject": "汽車構造原理",
-    "needs_review": true
-  },
-  {
-    "id": "114-2-124",
-    "source": "114-2",
-    "type": "multiple_choice",
-    "question": "260 至 1.280 (3)1.560 至 1.580 (4)1.960 至 1.980。",
-    "options": {
-      "A": "",
-      "B": "",
-      "C": "",
-      "D": ""
-    },
-    "answer": "",
-    "subject": "汽車構造原理",
-    "needs_review": true
-  },
-  {
-    "id": "114-2-130",
-    "source": "114-2",
-    "type": "multiple_choice",
-    "question": "",
-    "options": {
-      "A": "TCS",
-      "B": "EBD",
-      "C": "ESC",
-      "D": "ABS 是利用滑動率關係，維持煞 車性能於最佳狀態。"
-    },
-    "answer": "D",
-    "subject": "汽車駕駛理論",
-    "needs_review": true
-  },
-  {
     "id": "114-3-070",
     "source": "114-3",
     "type": "multiple_choice",
