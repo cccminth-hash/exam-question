@@ -54930,6 +54930,3036 @@
     "needs_review": false
   },
   {
+    "id": "114-2-001",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Tire Pressure Gauge",
+    "options": {
+      "A": "溫度計",
+      "B": "輪胎氣壓表",
+      "C": "電壓錶",
+      "D": "電流表"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-002",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Cylinder",
+    "options": {
+      "A": "汽缸",
+      "B": "行程",
+      "C": "真空",
+      "D": "搪缸"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-003",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Piston Ring",
+    "options": {
+      "A": "連桿",
+      "B": "飛輪",
+      "C": "活塞銷",
+      "D": "活塞環"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-004",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Timing Belt",
+    "options": {
+      "A": "汽門",
+      "B": "汽缸套",
+      "C": "正時皮帶",
+      "D": "頂上凸輪軸"
+    },
+    "answer": "C",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-005",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Fuel Pump",
+    "options": {
+      "A": "燃料噴油器",
+      "B": "節流閥",
+      "C": "燃油濾清器",
+      "D": "燃油泵 浦"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-006",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "High Pressure Pipe",
+    "options": {
+      "A": "高壓鋼管",
+      "B": "調速器",
+      "C": "預熱塞",
+      "D": "流 量限流閥"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-007",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Pressure Regulation Valve",
+    "options": {
+      "A": "壓力調節閥",
+      "B": "共軌管",
+      "C": "混合 比感知器",
+      "D": "電子控制單元"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-008",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Thermostat",
+    "options": {
+      "A": "水泵浦",
+      "B": "冷卻液",
+      "C": "防凍劑",
+      "D": "節溫器"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-009",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Turbocharger",
+    "options": {
+      "A": "空氣濾清器",
+      "B": "渦輪增壓器",
+      "C": "中間冷卻器",
+      "D": "進氣歧管"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-010",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Malfunction Indicator Lamp,MIL",
+    "options": {
+      "A": "活性碳罐",
+      "B": "故障指示燈",
+      "C": "觸媒微粒過濾器",
+      "D": "電磁閥"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-011",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Propeller Shaft",
+    "options": {
+      "A": "驅動軸",
+      "B": "滑動接頭",
+      "C": "傳動軸",
+      "D": "車軸"
+    },
+    "answer": "C",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-012",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Clutch Pedal",
+    "options": {
+      "A": "離合器總缸(總泵)",
+      "B": "離合器壓板",
+      "C": "離合器 片",
+      "D": "離合器踏板"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-013",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Torque Converter",
+    "options": {
+      "A": "無段變速箱",
+      "B": "扭力轉化器",
+      "C": "排檔桿",
+      "D": "雙離合器變速箱"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-014",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Brake Caliper",
+    "options": {
+      "A": "防鎖死煞車系統",
+      "B": "駐煞車拉桿",
+      "C": "比例閥",
+      "D": "煞車鉗夾"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-015",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Engine Retarder",
+    "options": {
+      "A": "引擎減速器",
+      "B": "電磁煞車",
+      "C": "橫擺感知器",
+      "D": "排氣煞車 第 1 頁，共 4 頁"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-016",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Wheel Bearing",
+    "options": {
+      "A": "輪轂",
+      "B": "車輪軸承",
+      "C": "避震器",
+      "D": "減震器"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-017",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Steering Wheel",
+    "options": {
+      "A": "橫拉桿",
+      "B": "動力儲存器",
+      "C": "方向盤",
+      "D": "轉向 軸"
+    },
+    "answer": "C",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-018",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Wheel Alignment",
+    "options": {
+      "A": "車輪定位",
+      "B": "車輪平衡",
+      "C": "轉向軸",
+      "D": "彈簧 吊耳"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-019",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Electric Power Assisted Steering,EPS",
+    "options": {
+      "A": "轉向齒輪",
+      "B": "自主 轉向系統",
+      "C": "電動輔助轉向",
+      "D": "轉向節臂"
+    },
+    "answer": "C",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-020",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Camshaft Position Sensor",
+    "options": {
+      "A": "點火控制電腦",
+      "B": "曲軸位置感知 器",
+      "C": "火星塞間隙",
+      "D": "凸輪軸位置感知器"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-021",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Alternator",
+    "options": {
+      "A": "直流電",
+      "B": "交流發電機",
+      "C": "電瓶",
+      "D": "搭鐵"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-022",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Ignition Switch",
+    "options": {
+      "A": "點火開關",
+      "B": "起動馬達",
+      "C": "免保養電瓶",
+      "D": "車輛防盜系統"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-023",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Alcohol Interlock",
+    "options": {
+      "A": "免鑰匙進入系統",
+      "B": "酒精鎖",
+      "C": "自動起停",
+      "D": "車寬燈"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-024",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Daytime Running Lamp",
+    "options": {
+      "A": "倒車燈",
+      "B": "氣體放電式頭燈",
+      "C": "停車 燈",
+      "D": "晝行燈"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-025",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Compressor",
+    "options": {
+      "A": "壓縮機",
+      "B": "蒸發器",
+      "C": "冷凝器",
+      "D": "鼓風機"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-026",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Expansion Valve",
+    "options": {
+      "A": "除霧元件",
+      "B": "空氣調節",
+      "C": "膨脹閥",
+      "D": "空氣 囊"
+    },
+    "answer": "C",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-027",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Cable Harness",
+    "options": {
+      "A": "保險絲盒",
+      "B": "速率計",
+      "C": "線組",
+      "D": "音響喇叭"
+    },
+    "answer": "C",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-028",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Tachograph",
+    "options": {
+      "A": "繼電器",
+      "B": "行車紀錄器",
+      "C": "里程計",
+      "D": "汽車區域 網路"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-029",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Instrument Cluster",
+    "options": {
+      "A": "儀表總成",
+      "B": "車門飾板",
+      "C": "室內後視鏡",
+      "D": "大樑"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-030",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Windscreen",
+    "options": {
+      "A": "車窗",
+      "B": "車門",
+      "C": "合金輪圈",
+      "D": "擋風玻璃"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-031",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Bumper",
+    "options": {
+      "A": "車柱",
+      "B": "行李廂",
+      "C": "保險桿",
+      "D": "引擎蓋"
+    },
+    "answer": "C",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-032",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Alloy Wheel",
+    "options": {
+      "A": "合金輪圈",
+      "B": "空氣囊",
+      "C": "盲點偵測系統",
+      "D": "車上 診斷系統 第 2 頁，共 4 頁"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-033",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Door Lock",
+    "options": {
+      "A": "安全帶",
+      "B": "車門飾板",
+      "C": "車門鎖",
+      "D": "大樑"
+    },
+    "answer": "C",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-034",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Frame",
+    "options": {
+      "A": "頭枕",
+      "B": "大樑",
+      "C": "擋風玻璃",
+      "D": "車頂"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-035",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Vehicle Identification Number,VIN",
+    "options": {
+      "A": "車身號碼",
+      "B": "檢驗設備",
+      "C": "引擎號碼",
+      "D": "車身識別碼"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-036",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Tractor trailer",
+    "options": {
+      "A": "拖車",
+      "B": "曳引車",
+      "C": "聯結車",
+      "D": "貨車"
+    },
+    "answer": "C",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-037",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Grade Ability",
+    "options": {
+      "A": "後懸",
+      "B": "爬坡能力",
+      "C": "前懸",
+      "D": "輪距"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-038",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Certification for Inspector",
+    "options": {
+      "A": "汽車檢驗員證",
+      "B": "行車執照",
+      "C": "汽車修護技工執照",
+      "D": "進口證明"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-039",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Traffic Marker",
+    "options": {
+      "A": "標誌",
+      "B": "標字",
+      "C": "匝道",
+      "D": "標線"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-040",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "Motor Insurance Certificate",
+    "options": {
+      "A": "出廠證明",
+      "B": "強制汽車責任保 險證",
+      "C": "行車執照",
+      "D": "牌照登記書 二、中譯英：單選題 20 分（每題 2 分）"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-041",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "頂車機",
+    "options": {
+      "A": "Ratchet",
+      "B": "Tachometer",
+      "C": "Puller",
+      "D": "Lifter"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-042",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽缸蓋墊片",
+    "options": {
+      "A": "Fuel Injector",
+      "B": "Sensor",
+      "C": "Cylinder Head Gasket",
+      "D": "Piezo Injector"
+    },
+    "answer": "C",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-043",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "排檔桿",
+    "options": {
+      "A": "Steering Knuckle",
+      "B": "Shift Lever",
+      "C": "Steering Gear Ratio",
+      "D": "Stabilizer"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-044",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "車輛防盜系統",
+    "options": {
+      "A": "Theft Deterrent System",
+      "B": "Keyless Entry System",
+      "C": "Alcohol Interlock",
+      "D": "High Mounted Lamp"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-045",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "室內後視鏡",
+    "options": {
+      "A": "Backward Mirror",
+      "B": "Interior Rearview Mirror",
+      "C": "Night Vision System,NV",
+      "D": "Vision Support System"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-046",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "緊急出口",
+    "options": {
+      "A": "Engine Number",
+      "B": "Electric Vehicle,EV",
+      "C": "Expansion Valve",
+      "D": "Emergency Exit"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-047",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車修護技工執照",
+    "options": {
+      "A": "Mechanic License",
+      "B": "Vehicle Transfer",
+      "C": "Overdue Inspection Car",
+      "D": "Vehicle Transfer"
+    },
+    "answer": "A",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-048",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "人行道",
+    "options": {
+      "A": "Interchange",
+      "B": "Sidewalk",
+      "C": "Expressway",
+      "D": "Railroad Crossing 第 3 頁，共 4 頁"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-049",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "車輛過戶登記書",
+    "options": {
+      "A": "Certificate of Vehicle",
+      "B": "Vehicle Transfer",
+      "C": "Certificate of Origin",
+      "D": "Certificate of Car"
+    },
+    "answer": "B",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-050",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "火星塞間隙",
+    "options": {
+      "A": "Ignition Coil",
+      "B": "Distributor",
+      "C": "Electronic Ignition",
+      "D": "Spark Plug Gap 第 4 頁，共 4 頁"
+    },
+    "answer": "D",
+    "subject": "汽車英文專業術語",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-051",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "乙類大客車，係指軸距未逾 4 公尺且核定總重量逾 4.5 噸之大客 車",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-052",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "後置引擎後輪驅動式簡稱為 R.R 汽車，係將引擎及傳動機構裝成 一體，置於汽車之後方，由後輪負責驅動，目前大客車多採用此 方式",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-053",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "進汽門早開晚關的目的，是協助排汽，使進汽充足，以提升引擎 容積效率",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-054",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "連桿把活塞的力量傳給曲軸或把曲軸的力量傳給活塞，使活塞做 往復運動，曲軸做旋轉運動",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-055",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "冷卻水循環過程為：水箱→下進水管→水泵→水套→節溫器→上 出水管→水箱。 （╳） 6. 當發電機發出電壓低於電瓶電壓時，由電瓶供給全車電器設備用 電，稱之為充電",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-056",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "四行程汽油引擎，活塞自上死點向下行至下死點，進汽門開、排 汽門關，為進氣行程",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-057",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "自動變速箱設有抑制起動開關，只有排擋在「P」或「N」位置時， 才能起動引擎。 （╳） 9. 電腦直接點火系統，係由分電盤直接供應高壓電給火星塞之點火 系統。 （╳） 10. 四行程引擎，曲軸旋轉一圈完成一個進氣、壓縮、動力和排氣工 作循環",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-058",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "車輛差速器的功用是產生差速作用，防止輪胎拖曳和減少輪胎磨 耗，能使車輛在轉彎時，內輪減速，外輪加速",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-059",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "內傾角之功用為使轉向後方向盤具有良好回復到正前方的特性。 第 1 頁，共 5 頁",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-060",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "電動汽車是純粹使用電動馬達為驅動力之汽車，其優點為不排放 廢氣，較無噪音與公害。 （╳） 14. 鬆開煞車踏板時，煞車總泵會產生油壓力，使得煞車蹄片回復原 來的位置",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-061",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "柴油引擎噴射泵調速器主要功用是能依引擎轉速及負荷改變噴油 量。 （╳） 16. 目前車用高速柴油引擎的熱力循環為笛塞爾循環(Diesel Cycle）",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-062",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "使用兩只大小不同的雙圈汽門彈簧，目的是要防止汽門諧震的情 形發生",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-063",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "離合器位於引擎與變速箱間，能使引擎動力與傳動系統接合或分 離",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-064",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "汽車懸吊系統主要功用在支撐車重及載重，以及吸收路面對車輛 之衝擊與震動，使乘坐舒適",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-065",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "氣體放電式燈組 HID 比鹵素燈泡更省電，照射度更增加。 （╳） 21. 為了行車安全，輪胎氣壓應保持正確，胎壓過高則胎面兩邊磨損較 快；胎壓過低則胎面中央磨損較快",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-066",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "排氣煞車係裝置在柴油引擎之排氣總管端設置碟型閥，透過閥門 的關閉，使廢氣無法排出，對汽缸內活塞產生阻力，以輔助車輛 之引擎煞車效果，排氣煞車在低檔位高轉速時作用力最大",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-067",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "車輛控制區域網路 CAN（Controller Area Network）用來取代傳 統電路接線系統，藉以降低接線成本、複雜度，車身體積與重量",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-068",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "當混合動力電動車 HEV（Hybrid Electric Vehicles）處於減速狀 態時，馬達會變成發電機發電模式回充電池。 （╳） 25. 鉛蓄電池的電瓶液(電水)係用純鹽酸與蒸餾水配製而成，充滿電 時電水比重為 1.260～1.280。 第 2 頁，共 5 頁",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-069",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "壓力式水箱蓋的主要功用為",
+    "options": {
+      "A": "使引擎很快達工作溫度",
+      "B": "增 加水箱容量",
+      "C": "防止冰凍",
+      "D": "提高冷卻水的沸點。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-070",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "引擎在何種狀況下，應使用黏度較高的機油",
+    "options": {
+      "A": "夏天",
+      "B": "冬天",
+      "C": "高速",
+      "D": "輕負荷。"
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-071",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "柴油引擎進氣行程吸入",
+    "options": {
+      "A": "柴油",
+      "B": "二氧化碳",
+      "C": "混合汽",
+      "D": "純空氣。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-072",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "下列何者不是離合器打滑的原因",
+    "options": {
+      "A": "離合器片過度磨耗",
+      "B": "離 合器踏板空檔間隙太大",
+      "C": "離合器片表面有油污",
+      "D": "離合器壓 板彈簧太弱或折斷。"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-073",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "引擎工作運轉之四要素為",
+    "options": {
+      "A": "空氣、壓縮、點火、排氣",
+      "B": "空氣、 燃料、壓縮、點火",
+      "C": "進氣、排氣、壓縮、點火",
+      "D": "空氣、壓縮、 進氣、點火。"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-074",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "傳動軸間可使兩軸主動端與被動端傳輸不在一直線而成一角度 時，不影響傳動速度，此機件為",
+    "options": {
+      "A": "滑動接頭",
+      "B": "差速器",
+      "C": "萬 向接頭",
+      "D": "轉向柱。"
+    },
+    "answer": "C",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-075",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "下列何者不屬於引擎性能",
+    "options": {
+      "A": "扭力",
+      "B": "馬力",
+      "C": "可承載客貨量",
+      "D": "熱效率及燃油消耗率。"
+    },
+    "answer": "C",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-076",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "燃料消耗最少時之引擎轉速，稱為",
+    "options": {
+      "A": "最高引擎轉數",
+      "B": "經濟轉 速",
+      "C": "燃油效率轉速",
+      "D": "最佳行駛里程數。"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-077",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽門彈簧必須能承受高溫、高壓，彈力須適當，若彈簧彈力太弱 時",
+    "options": {
+      "A": "容易使汽門關閉不良而漏氣",
+      "B": "易使凸輪磨損",
+      "C": "不影 響引擎轉速",
+      "D": "並不會造成引擎動力不良影響。"
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-078",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車輪胎與地面接觸時，因摩擦產生之阻力稱為",
+    "options": {
+      "A": "空氣阻力",
+      "B": "加速阻力",
+      "C": "斜坡阻力",
+      "D": "滾動阻力。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-079",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "下列何者不是全時四輪驅動式汽車的優點",
+    "options": {
+      "A": "牽引力較大",
+      "B": "構造較複雜",
+      "C": "爬坡力較強",
+      "D": "能適應各種不同路面狀況。 第 3 頁，共 5 頁"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-080",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "下列何者不是活塞應具備的特性",
+    "options": {
+      "A": "強度大、耐磨",
+      "B": "需能耐高 溫與高壓",
+      "C": "膨脹係數大",
+      "D": "質輕且導熱性佳。"
+    },
+    "answer": "C",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-081",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "後置引擎後輪驅動式汽車的優點為",
+    "options": {
+      "A": "轉彎性能較佳",
+      "B": "引擎 之冷卻效果較佳",
+      "C": "引擎及變速箱操控性較佳",
+      "D": "重心較低。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-082",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "四行程汽油引擎性能，扭力在引擎中速時較高，在高速及低速時 較低，主要是受那種因素之影響？",
+    "options": {
+      "A": "壓縮比",
+      "B": "點火正時",
+      "C": "動力重疊",
+      "D": "容積效率。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-083",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "前輪校正項目中，由車輛前面看避震器轉向軸線或大王銷與鉛垂 線所夾之角度稱為",
+    "options": {
+      "A": "內傾角",
+      "B": "外傾角",
+      "C": "後傾角",
+      "D": "以上 皆非。"
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-084",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車冷氣系統，主要功能為調節液態冷媒進入蒸發器的冷媒量的 是",
+    "options": {
+      "A": "壓縮機",
+      "B": "蒸發器",
+      "C": "膨脹閥",
+      "D": "冷凝器。"
+    },
+    "answer": "C",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-085",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "當車輛發生車道偏離，而駕駛員並沒有採取任何應對措施時，發 出警告的汽車新式設備是",
+    "options": {
+      "A": "盲點偵測系統",
+      "B": "車道偏離警告 系統",
+      "C": "防撞警示系統",
+      "D": "夜視系統。"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-086",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "95 無鉛汽油與 92 無鉛汽油最主要差異是",
+    "options": {
+      "A": "熱值",
+      "B": "燃點",
+      "C": "含鉛量",
+      "D": "辛烷值。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-087",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "排氣管排藍白色煙，顯示在汽缸內",
+    "options": {
+      "A": "混合汽太濃",
+      "B": "有機油燃 燒",
+      "C": "火花微弱",
+      "D": "燃料含有水分。"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-088",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽油引擎之熱力循環屬於",
+    "options": {
+      "A": "等壓循環",
+      "B": "等容循環",
+      "C": "混合 循環",
+      "D": "雙燃燒循環。"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-089",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "徑向層輪胎規格 205/60 R15，其中 205 表示",
+    "options": {
+      "A": "輪胎寬度 205mm",
+      "B": "輪胎寬度 205cm",
+      "C": "輪胎高度 205mm",
+      "D": "輪胎高度 205cm。"
+    },
+    "answer": "A",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-090",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車轉向原理是依據",
+    "options": {
+      "A": "巴斯卡",
+      "B": "槓桿",
+      "C": "阿克曼",
+      "D": "柏努力 轉向原理。"
+    },
+    "answer": "C",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-091",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "活塞在壓縮行程中，汽缸內所產生之最大壓力稱為",
+    "options": {
+      "A": "汽缸扭力",
+      "B": "燃燒壓力",
+      "C": "壓縮比",
+      "D": "汽缸壓力。 第 4 頁，共 5 頁"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-092",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "下列何者不是潤滑油(機油)應具備的條件",
+    "options": {
+      "A": "耐高溫",
+      "B": "易氧 化",
+      "C": "不易凝結",
+      "D": "流動性佳。"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-093",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "車輛行駛過程欲變換車道或停車時可偵測死角，用以察覺停車、 路口轉角或其他方向的來車或是行人，並提出警訊，此車輛先進 設備稱為",
+    "options": {
+      "A": "車道偏離輔助警示系統 LDWS",
+      "B": "盲點偵測系統 BSDS",
+      "C": "夜視系統 NV",
+      "D": "適應性定速巡航控制 ACC。 第 5 頁，共 5 頁"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理概論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-094",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "汽車電氣系統選用電線號數代表電線導體的截面積，號數愈大， 截面積愈小，電阻愈大",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-095",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "強制通風(PCV)系統是將進入曲軸箱內之空氣與吹漏氣體混合後 導引至汽缸中燃燒。 ( ╳ ) 4. 電瓶將正極板與負極板間插入隔板，即成極板組，極板組中正極 板比負極板多一塊",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-096",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "在同一條件下將汽油引擎與柴油引擎的輸出馬力作比較，汽油引 擎之輸出馬力較柴油引擎大。 ( ╳ ) 6. 缸數愈多，動力重疊度愈大，飛輪所需儲存動力愈大。 ( ╳ ) 7. 冷氣壓縮機多由引擎凸輪軸驅動",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-097",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "汽門機構中汽門彈簧主要功用是為關閉汽門，所以其彈力須適當",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-098",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "汽車引擎排氣再循環裝置(EGR)，係將排氣的一部份再送入進氣系 統與新鮮混合氣混合，以降低燃燒室之高溫，減少 NOx 的產生量",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-099",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "電瓶充電時，由正極板旁溢出氣體為 O ，負極板附近溢出氣體為 2 H 。 2 ( ╳ ) 11. 離合器踏板之游隙太小，會使離合器分離不良，而造成排檔困難。 ( ╳ ) 12. 在動力行程中，汽缸內所產生之混合汽最大壓力，稱為汽缸壓力",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-100",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "分電盤中之真空點火提前器是隨著引擎負荷變化時，進汽歧管之 真空及混合汽之混合比例改變，來修正點火時間。 ( ╳ ) 14. 含氧感知器(Oxygen Sensor)是用以感測在進汽歧管吸入空氣之含 氧量",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-101",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "引擎的最高轉速並不是最大扭力，所以汽車以最高的引擎轉速行 駛時，並不是最省油的開車方法",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-102",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "某四行程引擎其進汽門早開 12 度晚關 56 度，排氣門早開 47 度 晚關 21 度時，則其汽門重疊角度為 33 度。 ( ╳ ) 17. 汽車煞車系統的作用就是將引擎所發出的動力傳送至車輪，而使 車輛能夠行駛。 第 1 頁，共 4 頁",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-103",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "偏位活塞因為活塞銷孔的中心線與活塞之中心線不在同一直線 上，所以可以在引擎發動時，減少活塞對汽缸壁產生之拍擊力",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-104",
+    "source": "114-2",
+    "type": "true_false",
+    "question": "柴油引擎預熱系統在起動引擎時，仍繼續加熱至引擎順利發動 後，直到關閉起動開關，預熱塞才不再作用。 ( ╳ ) 20. 柴油引擎展開室式燃燒室的表面積與容積比較小，所以一定要使 用噴射壓力較高之針型噴油嘴。 二、單選題：40 分（每題 2 分，請選出最適答案）",
+    "options": {
+      "A": "正確（是）",
+      "B": "錯誤（否）",
+      "C": "",
+      "D": ""
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-105",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "進汽門早開晚關的目的是",
+    "options": {
+      "A": "進氣充分增加動力",
+      "B": "減少爆震",
+      "C": "防止漏氣",
+      "D": "使汽門不易損壞。"
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-106",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "鼓式煞車之蹄片與煞車鼓間需保持適當間隙，若無煞車間隙，則 會造成",
+    "options": {
+      "A": "踏板自由行程會變大",
+      "B": "煞車踏板過低",
+      "C": "無煞車",
+      "D": "煞車容易咬死。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-107",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "柴油噴射泵調速器主要用於",
+    "options": {
+      "A": "控制噴油時間",
+      "B": "控制噴油量",
+      "C": "控制噴油壓力",
+      "D": "控制噴油速度 來調節引擎的轉速。"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-108",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "引擎排汽門承受較高的溫度，所以將排汽門桿設計中間挖空填裝 何種物質以幫助散熱",
+    "options": {
+      "A": "鈉",
+      "B": "鉻",
+      "C": "鋁",
+      "D": "鎳。"
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-109",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "冷氣系統中將膨脹閥送來的液態冷媒，蒸發成氣態冷媒的設備是",
+    "options": {
+      "A": "乾燥瓶",
+      "B": "壓縮機",
+      "C": "蒸發器",
+      "D": "冷凝器。"
+    },
+    "answer": "C",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-110",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "超速傳動的目的下列何者有誤",
+    "options": {
+      "A": "高速行駛時傳動軸傳速比引擎 轉速快",
+      "B": "引擎轉速減低，可增長引擎壽命",
+      "C": "節省燃料",
+      "D": "可 增強扭力。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-111",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "當引擎運轉時，提供引擎轉速訊號給 ECU，以計算活塞與曲軸的位 置為",
+    "options": {
+      "A": "曲軸位置感知器",
+      "B": "含氧感知器",
+      "C": "節汽門位置感知器",
+      "D": "爆震感知器。"
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-112",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "排氣煞車是透過關閉閥門使廢氣無法排出，以協助車輛產生煞車 效果，而該閥門一般裝置在",
+    "options": {
+      "A": "排汽歧管末端",
+      "B": "變速箱後方",
+      "C": "消音器後端",
+      "D": "消音器前端。"
+    },
+    "answer": "A",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-113",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "六缸四行程引擎若排氣門早開 47 度晚關 21 度時，則其每一汽缸 的動力重疊角度為",
+    "options": {
+      "A": "39 度",
+      "B": "78 度",
+      "C": "13 度",
+      "D": "23 度。 第 2 頁，共 4 頁"
+    },
+    "answer": "C",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-114",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車新式系統中，利用輪胎摩擦力在限度內自動控制起步及加速 的驅動力，以避免驅動輪打滑及維持方向的穩定性的設備是",
+    "options": {
+      "A": "緊急煞車輔助系統",
+      "B": "循跡控制系統",
+      "C": "電子煞車力分配系 統",
+      "D": "車輛穩定性電子式控制系統。"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-115",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "從車側看轉向軸(大王銷)中心線與地面鉛垂線所夾之角度稱為",
+    "options": {
+      "A": "外傾角",
+      "B": "內傾角",
+      "C": "後傾角",
+      "D": "轉向前展。"
+    },
+    "answer": "C",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-116",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "一般引擎之汽門腳間隙太大則容易發生",
+    "options": {
+      "A": "汽門無法完全關閉",
+      "B": "汽門座燒損",
+      "C": "汽門早開晚關",
+      "D": "汽門晚開早關。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-117",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽油引擎曲軸箱之吹漏氣含有大量的",
+    "options": {
+      "A": "CO",
+      "B": "HC",
+      "C": "NOx",
+      "D": "CO 2 氣體。"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-118",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "在車輪定位中，對輪胎的磨耗影響最大的是",
+    "options": {
+      "A": "外傾角",
+      "B": "內傾 角",
+      "C": "後傾角",
+      "D": "前束。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-119",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "活塞應具備特性下列何者為非",
+    "options": {
+      "A": "耐高溫",
+      "B": "耐磨強度大",
+      "C": "導 熱性佳",
+      "D": "質重。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-120",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "目前常使用於中、大型車輛，只負責傳遞動力，車重全由後軸殼 承擔之後地軸類型為",
+    "options": {
+      "A": "半浮式",
+      "B": "全浮式",
+      "C": "擺動式",
+      "D": "整體 式。"
+    },
+    "answer": "B",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-121",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽油噴射系統中用來感知被吸入汽缸內的空氣量的感知器為",
+    "options": {
+      "A": "引擎水溫感知器",
+      "B": "節汽門位置感知器",
+      "C": "汽油壓力調節器",
+      "D": "空氣流量感知器。"
+    },
+    "answer": "D",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-122",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "某六汽缸引擎，汽缸直徑為 100mm，行程為 80mm，則其總排氣量 為",
+    "options": {
+      "A": "628c.c.",
+      "B": "2000c.c.",
+      "C": "3768c.c.",
+      "D": "2512c.c.。"
+    },
+    "answer": "C",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-125",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "飛輪的功用在何行程時吸收慣性動能並暫存",
+    "options": {
+      "A": "進氣行程",
+      "B": "壓 縮行程",
+      "C": "動力行程",
+      "D": "排氣行程。 三、複選題：20 分（每題 2 分，全部答對該題才予以計分） ( 1 、 2 、 4 ) 1. 除了貯液器/乾燥瓶、冷媒壓縮機外，下列何者為汽車冷氣 循環系統之主要機件 (1)冷凝器 (2)蒸發器 (3)水箱 (4)膨脹閥。 第 3 頁，共 4 頁"
+    },
+    "answer": "C",
+    "subject": "汽車構造原理",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-126",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "從引擎性能曲線圖上得知，最省油時之引擎狀態是在",
+    "options": {
+      "A": "扭力最 大",
+      "B": "最高轉速",
+      "C": "馬力最大",
+      "D": "速度最大。"
+    },
+    "answer": "A",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-127",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "行駛中的汽車，空氣阻力中何者佔的比例最大",
+    "options": {
+      "A": "汽車正面阻 力",
+      "B": "車尾渦流阻力",
+      "C": "汽車表面摩擦力",
+      "D": "排氣阻力。"
+    },
+    "answer": "A",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-128",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "車輛緊急煞車致車輪鎖死時，煞車距離會",
+    "options": {
+      "A": "不變",
+      "B": "無關",
+      "C": "變長",
+      "D": "縮短。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-129",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "行車時，最適當的視距約為車速的",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "5 倍。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-131",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "依道路交通管理處罰條例第 44 條規定，汽車駕駛人駕駛汽車行 近行人穿越道，有行人穿越時，應",
+    "options": {
+      "A": "加速通過",
+      "B": "暫停讓行人 先行通過",
+      "C": "停在枕木紋上，等行人通過",
+      "D": "緊急煞車，迫近行 人逼其退讓。"
+    },
+    "answer": "B",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-132",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "國道路況查詢之電話為",
+    "options": {
+      "A": "1955",
+      "B": "1999",
+      "C": "1689",
+      "D": "1968。"
+    },
+    "answer": "D",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-133",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "在道路交通事故鑑定的準則中，認為駕駛人應共同遵守交通規 則，若其中一方違犯法規規定，即應負交通事故責任，此為法律 之",
+    "options": {
+      "A": "明確性原則",
+      "B": "信賴原則",
+      "C": "平等原則",
+      "D": "比例原則。"
+    },
+    "answer": "B",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-134",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "行車中至少",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "10 秒鐘，要做一次例行察 視，雙眼游動仔細的看近的、遠的、左方、右方，然後再看 後方，瞭解四週環境。"
+    },
+    "answer": "A",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-135",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "要提 高驅動力來克服行駛阻力，最好的方法是",
+    "options": {
+      "A": "猛加油門",
+      "B": "升檔",
+      "C": "降檔",
+      "D": "提高引擎轉速。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-136",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "下列 何種輪胎狀況不容易發生水漂現象",
+    "options": {
+      "A": "使用輻射輪胎",
+      "B": "使用胎紋深度較淺輪胎",
+      "C": "輪胎胎壓過低",
+      "D": "高速行駛。 第 1 頁，共 5 頁"
+    },
+    "answer": "A",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-137",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "煞車 來令片磨損時，煞車踏板的空檔間隙",
+    "options": {
+      "A": "不變",
+      "B": "變小",
+      "C": "變大",
+      "D": "兩者無關。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-138",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "行車 遇濃霧，能見度低於",
+    "options": {
+      "A": "40",
+      "B": "50",
+      "C": "60",
+      "D": "100 公尺時 應暫停路邊。"
+    },
+    "answer": "A",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-139",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "離合 器踏板之空檔間隙比正常較小時",
+    "options": {
+      "A": "更容易換檔",
+      "B": "離合 器容易打滑",
+      "C": "離合器比較難分離，換檔困難",
+      "D": "不影響。"
+    },
+    "answer": "B",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-140",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "當車 速增加到每小時 100 公里時，駕駛人的視野約為",
+    "options": {
+      "A": "80 至 100",
+      "B": "60 至 75",
+      "C": "40 至 45",
+      "D": "20 至 30 度。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-141",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "行車 至交岔路口，並已越過行人穿越道，如果黃燈亮了，應該",
+    "options": {
+      "A": "馬上停車",
+      "B": "小心繼續前進",
+      "C": "退回行人穿越道後面",
+      "D": "重 踩油門加速通過。"
+    },
+    "answer": "B",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-142",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "車輛 輪胎平衡不良時，駕駛人可由何狀況獲知?",
+    "options": {
+      "A": "輪胎單邊磨 損",
+      "B": "車身擺動",
+      "C": "方向盤抖動不穩定",
+      "D": "汽車會偏行一邊。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-143",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車 在坡道上行駛 100 公尺後，其高度升高 4 公尺，設汽車總重 為 2,000 公斤，則其爬坡阻力為",
+    "options": {
+      "A": "40",
+      "B": "50",
+      "C": "60",
+      "D": "80 公斤。"
+    },
+    "answer": "D",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-144",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "「臨 時停車」是指車輛的引擎未熄火，停車時間未滿",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "10 分鐘，而保持立即行駛之狀態者。"
+    },
+    "answer": "A",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-145",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "行車 紀錄卡紙更換、拆下時應再記錄里程數並保存",
+    "options": {
+      "A": "半",
+      "B": "1",
+      "C": "2",
+      "D": "3 年。"
+    },
+    "answer": "B",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-146",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "當車 輛速度與車輪速度之滑動率在",
+    "options": {
+      "A": "0%",
+      "B": "10%至 30%",
+      "C": "40%至 50%",
+      "D": "100% 時煞車力最大，煞車距離最短。"
+    },
+    "answer": "B",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-147",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "在駕 駛行為上，誤認交通號誌管制意思是屬於",
+    "options": {
+      "A": "知覺遲誤",
+      "B": "行動錯誤",
+      "C": "操作錯誤",
+      "D": "判斷錯誤。"
+    },
+    "answer": "D",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-148",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "1 馬 力(PS)等於每分鐘做",
+    "options": {
+      "A": "75",
+      "B": "550",
+      "C": "3,000",
+      "D": "4,500 kg-m 的功率。"
+    },
+    "answer": "D",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-149",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車 加速時必須克服慣性，才能使速度增快，此種阻力稱之",
+    "options": {
+      "A": "滾動阻力",
+      "B": "斜坡阻力",
+      "C": "加速阻力",
+      "D": "空氣阻力。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-150",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "控制 汽車行進、轉向、加速、減速和停止的主要力量為",
+    "options": {
+      "A": "重力",
+      "B": "牽引力",
+      "C": "離心力",
+      "D": "摩擦力。"
+    },
+    "answer": "D",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-151",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "在煞 車停止距離中之空走距離與",
+    "options": {
+      "A": "交通環境",
+      "B": "駕駛人反應 時間",
+      "C": "地面濕滑度",
+      "D": "車重 最有關係。 第 2 頁，共 5 頁"
+    },
+    "answer": "B",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-152",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "依道 路交通安全規則第 114 條規定，連續駕車不得超過",
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "10",
+      "D": "12 小時。"
+    },
+    "answer": "B",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-153",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "行駛 中的汽車，其空氣阻力的大小與下列何者之平方成正比?",
+    "options": {
+      "A": "空氣密度",
+      "B": "汽車前面投影面積",
+      "C": "車重",
+      "D": "空氣與汽車 之相對速度。"
+    },
+    "answer": "D",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-154",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "依道 路交通安全規則第 64 條規定，駕駛人視力標準矯正後兩眼 視力應達",
+    "options": {
+      "A": "0.5",
+      "B": "0.6",
+      "C": "0.7",
+      "D": "0.8 以上。"
+    },
+    "answer": "D",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-155",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "駕駛 汽車時遇有狀況的連鎖反應動作是",
+    "options": {
+      "A": "想、看、做",
+      "B": "看、聽、做",
+      "C": "看、想、做",
+      "D": "停、看、做。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-156",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "以車 距法保持安全距離，如車速為每小時 100 公里時，大型車應 有",
+    "options": {
+      "A": "40",
+      "B": "50",
+      "C": "60",
+      "D": "80 公尺的跟車距離。"
+    },
+    "answer": "D",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-157",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "渦流 空氣阻力主要是來自車輛的",
+    "options": {
+      "A": "上方",
+      "B": "前方",
+      "C": "後方",
+      "D": "側方。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-158",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車 輪胎兩側部分有異常磨損的原因為",
+    "options": {
+      "A": "胎壓過高",
+      "B": "胎壓 過低",
+      "C": "常用緊急煞車",
+      "D": "經常急加速。"
+    },
+    "answer": "B",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-159",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "正常 視力為 1.2 的駕駛人，當車速提升至 72 公里/小時，視力將 降至約",
+    "options": {
+      "A": "0.4",
+      "B": "0.5",
+      "C": "0.6",
+      "D": "0.8。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-160",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "所謂 坑道視野是指視野的明視範圍小於",
+    "options": {
+      "A": "40",
+      "B": "45",
+      "C": "60",
+      "D": "75 度 時之情況。"
+    },
+    "answer": "A",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-161",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "煞車 油因高溫汽化而產生許多氣泡，使得煞車能力大為降低，這 種現象稱為",
+    "options": {
+      "A": "衰減",
+      "B": "煞車卡住",
+      "C": "汽阻",
+      "D": "洩漏。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-162",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "一大 貨車在時速 40 公里，其煞車距離為 15 公尺，而時速 80 公 里，其煞車距離為",
+    "options": {
+      "A": "80",
+      "B": "60",
+      "C": "40",
+      "D": "30 公尺。"
+    },
+    "answer": "B",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-163",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "車輛 轉彎時，輪胎產生橫滑愈小",
+    "options": {
+      "A": "斜坡阻力",
+      "B": "加速阻力",
+      "C": "滾動阻力",
+      "D": "空氣阻力 愈小。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-164",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "發生 車禍向車輛行車事故鑑定委員會申請鑑定，應於肇事日期起",
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "6",
+      "D": "12 個月內提出申請。"
+    },
+    "answer": "C",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-165",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "一般 駕駛人在夜間行車其視力僅為白晝的",
+    "options": {
+      "A": "1/4",
+      "B": "1/5",
+      "C": "1/6",
+      "D": "1/8。 第 3 頁，共 5 頁"
+    },
+    "answer": "D",
+    "subject": "汽車駕駛理論",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-166",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車不依限期參加定期檢驗或臨時檢驗者，處汽車所有人罰鍰；逾 期 1 個月以上者並吊扣其牌照，至檢驗合格後發還，逾期",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6 個月以上者，註銷其牌照。"
+    },
+    "answer": "D",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-167",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車駕駛人，駕駛汽車行近鐵路平交道，應將時速減至",
+    "options": {
+      "A": "10",
+      "B": "15",
+      "C": "20",
+      "D": "30 公里以下。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-168",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車右轉彎時，應距交岔路口",
+    "options": {
+      "A": "10",
+      "B": "15",
+      "C": "20",
+      "D": "30 公尺前顯 示方向燈或手勢，換入外側車道、右轉車道或慢車道，駛至路口後 再行右轉。"
+    },
+    "answer": "D",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-169",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車駕駛人將駕駛執照借供他人駕車，應吊扣其駕駛執照",
+    "options": {
+      "A": "1 個月",
+      "B": "3 個月",
+      "C": "6 個月",
+      "D": "1 年。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-170",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車駕駛人，駕駛汽車行近行人穿越道或其他依法可供行人穿越之 交岔路口，有行人穿越時，不暫停讓行人先行通過者，處新臺幣 1,200 元以上",
+    "options": {
+      "A": "1,800",
+      "B": "2,400",
+      "C": "3,600",
+      "D": "6,000 元以下罰鍰。"
+    },
+    "answer": "D",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-171",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車已領有號牌而未懸掛或不依指定位置懸掛者，除處罰鍰外，",
+    "options": {
+      "A": "牌照吊扣 3 個月",
+      "B": "牌照吊扣 6 個月",
+      "C": "牌照吊銷",
+      "D": "責令改正。"
+    },
+    "answer": "C",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-172",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車駕駛人駕駛汽車，行車速度超過規定之最高時速",
+    "options": {
+      "A": "40",
+      "B": "35",
+      "C": "30",
+      "D": "25 公里以上，除當場禁止其駕駛外，處新臺幣 6,000 元以 上 36,000 元以下罰鍰，並吊扣該汽車牌照 6 個月。"
+    },
+    "answer": "A",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-173",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車行駛時，損毀或變造汽車牌照、塗抹污損牌照，或以安裝其他 器具之方式，使不能辨認其牌號者，處汽車所有人新臺幣 2,400 元 以上 4,800 元以下罰鍰，並",
+    "options": {
+      "A": "吊銷駕照",
+      "B": "車輛沒入",
+      "C": "責令申 請換領牌照或改正",
+      "D": "繳清罰款後牌照發還。"
+    },
+    "answer": "C",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-174",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車裝載貨物行經設有地磅處所",
+    "options": {
+      "A": "5",
+      "B": "10",
+      "C": "15",
+      "D": "20 公里內 路段，未依標誌、標線、號誌指示或不服從交通勤務警察或依法令 第 1 頁，共 5 頁"
+    },
+    "answer": "A",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-175",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車駕駛人爭道行駛，支線道車不讓幹線道車先行。少線道車不讓 多線道車先行。車道數相同時，",
+    "options": {
+      "A": "右方車不讓左方車先行",
+      "B": "左 方車不讓右方車先行",
+      "C": "小型車未禮讓大型車先行",
+      "D": "一般車輛未 禮讓慢車先行。 處新臺幣 600 元以上 1,800 元以下罰鍰。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-176",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車駕駛人，駕車在鐵路平交道超車，處新臺幣 15,000 元以上 90,000 元以下罰鍰。因而肇事者，",
+    "options": {
+      "A": "吊扣駕駛執照 3 個月",
+      "B": "吊 銷駕駛執照",
+      "C": "註銷駕駛執照",
+      "D": "吊扣駕駛執照 4 年。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-177",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "非屬汽車範圍而行駛於道路上之動力機械，未依規定請領",
+    "options": {
+      "A": "牌照",
+      "B": "臨時牌照",
+      "C": "臨時通行證",
+      "D": "牌證 者，處所有人或駕駛人罰鍰。"
+    },
+    "answer": "C",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-178",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車駕駛人爭道行駛，聞消防車、救護車之警號，不立即避讓者， 處汽車駕駛人新臺幣",
+    "options": {
+      "A": "1,200 元罰鍰",
+      "B": "1,800 元罰鍰",
+      "C": "3,000 元罰鍰並吊銷駕駛執照",
+      "D": "3,600 元罰鍰並吊銷駕駛執照。"
+    },
+    "answer": "D",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-179",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "經以科學儀器取得行車速度超過規定之最高速限或低於規定之最低 速限證據資料者，在一般道路應於",
+    "options": {
+      "A": "50 至 100",
+      "B": "100 至 300",
+      "C": "300 至 500",
+      "D": "500 至 1,000 公尺前，設置測速取締標誌。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-180",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車駕駛人在道路收費停車處所停車，未依規定繳費，主管機關應 書面通知駕駛人於",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "7",
+      "D": "10 日內補繳，並收取必要 之工本費用，逾期再不繳納，處新臺幣 300 元罰鍰。"
+    },
+    "answer": "C",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-181",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車駕駛人，連續駕車超過 8 小時經查屬實，處新臺幣 1,200 元以 上 2,400 元以下罰鍰，並禁止其駕駛；如應歸責於汽車所有人者， 得吊扣其汽車牌照",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "5",
+      "D": "6 個月。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-182",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽缸總排氣量 550 立方公分以上之機車，全長不得超過",
+    "options": {
+      "A": "2.5",
+      "B": "3",
+      "C": "3.5",
+      "D": "4 公尺。"
+    },
+    "answer": "D",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-183",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "檢驗不合格之汽車，責令於",
+    "options": {
+      "A": "1 個月內",
+      "B": "10 天內",
+      "C": "2 個月內",
+      "D": "7 天 內整修完善申請覆驗。 第 2 頁，共 5 頁"
+    },
+    "answer": "A",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-184",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "微型電動二輪車係指經型式審驗合格，以電力為主，最大行駛速率 在每小時",
+    "options": {
+      "A": "20",
+      "B": "25",
+      "C": "30",
+      "D": "35 公里 以下，且車重（不含電 池）在 40 公斤以下之二輪車輛。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-185",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "出廠年份逾 10 年之營業大客車或高壓罐槽車，每年至少檢驗",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4 次。"
+    },
+    "answer": "C",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-186",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "停車時應依車輛順行方向緊靠道路邊緣，其前後輪胎外側距離緣石 或路面邊緣不得逾",
+    "options": {
+      "A": "100",
+      "B": "60",
+      "C": "50",
+      "D": "40 公分。"
+    },
+    "answer": "D",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-187",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "應考大型重型機車駕駛執照者，須領有普通重型機車駕駛執照多久 時間以上之經歷，並經立案之駕駛訓練機構駕駛訓練結業?",
+    "options": {
+      "A": "6 個 月",
+      "B": "1 年",
+      "C": "2 年",
+      "D": "3 年。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-188",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車於夜間行駛，交會時除應保持安全間隔外，應使用",
+    "options": {
+      "A": "近光燈",
+      "B": "遠光燈",
+      "C": "危險警告燈",
+      "D": "無限制。"
+    },
+    "answer": "A",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-189",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "申請汽車駕駛執照筆試、路考，經考驗不合格申請再考驗者，距上 次考驗之時間不得少於",
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "10",
+      "D": "15 日。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-190",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "全聯結車全長不得超過",
+    "options": {
+      "A": "22",
+      "B": "21",
+      "C": "20",
+      "D": "18 公尺。"
+    },
+    "answer": "C",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-191",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "領有牌照之汽車，其出廠年份，自用小客車滿 10 年以上者，每年至 少檢驗",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4 次。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-192",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "自 106 年 7 月 1 日起，新領或未逾 75 歲駕駛人已領有之普通駕駛執 照有效期間至年滿 75 歲止，其後應每滿",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "6 年 換發一次。"
+    },
+    "answer": "C",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-193",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "依照道路交通安全規則規定，",
+    "options": {
+      "A": "小型客貨兩用車",
+      "B": "自用小客車",
+      "C": "大貨車、小貨車",
+      "D": "大型重型機車 應在車後方標示牌照號碼。"
+    },
+    "answer": "C",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-194",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車因故停駛期限最多不得超過幾年，逾期即將牌照註銷?",
+    "options": {
+      "A": "半年",
+      "B": "1 年",
+      "C": "2 年",
+      "D": "3 年。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-195",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "古董車是指車齡逾",
+    "options": {
+      "A": "20",
+      "B": "25",
+      "C": "30",
+      "D": "35 年，經交通部委託之 審驗機構審驗合格且限領用專用牌照之小客車及機車。"
+    },
+    "answer": "D",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-196",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "依現行規定新登檢領照時，下列哪一種車輛應裝設合於規定之行車 視野輔助系統？",
+    "options": {
+      "A": "自用小客車",
+      "B": "大貨車",
+      "C": "計程車",
+      "D": "救護車。 第 3 頁，共 5 頁"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-197",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車所有人具有同一型式之汽車在幾輛以上或汽車修理廠備置新品 引擎者，得向公路監理機關申領預備引擎使用證？",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8 輛。"
+    },
+    "answer": "A",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-198",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "汽車行駛於高速公路長度 4 公里以上之隧道內，如因隧道內道路壅 塞導致車速低於每小時 20 公里時，仍應保持多少公尺以上之安全距 離？",
+    "options": {
+      "A": "10",
+      "B": "20",
+      "C": "30",
+      "D": "50 公尺。"
+    },
+    "answer": "B",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-199",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "在正常天候狀況下，小型汽車以時速 80 公里行駛高速公路，同車道 前後兩車間至少應保持",
+    "options": {
+      "A": "20",
+      "B": "30",
+      "C": "40",
+      "D": "60 公尺行車安全距 離。"
+    },
+    "answer": "C",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-200",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "高速公路或快速公路與其他道路連接，以匝道構成立體相交之部分 為",
+    "options": {
+      "A": "路肩",
+      "B": "爬坡道",
+      "C": "交流道",
+      "D": "中央分隔帶。"
+    },
+    "answer": "C",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-201",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "拖吊車輛於執行拖吊任務時，除有特殊狀況外，應行駛",
+    "options": {
+      "A": "內側車 道",
+      "B": "中線車道",
+      "C": "中外車道",
+      "D": "外側車道 ，並禁止變換車道。"
+    },
+    "answer": "D",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-202",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "「省道路線編號」指示標誌之體形為",
+    "options": {
+      "A": "盾形",
+      "B": "梅花形",
+      "C": "箭頭 形",
+      "D": "圓形。"
+    },
+    "answer": "A",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-203",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "車道線係用以劃分各線車道，指示車輛駕駛人循車道行駛。本標線 為白虛線，線段長 4 公尺，間距 6 公尺，線寛為",
+    "options": {
+      "A": "25",
+      "B": "20",
+      "C": "15",
+      "D": "10 公分。"
+    },
+    "answer": "D",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-204",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "標誌之體形，用於一般警告標誌為何種形狀？",
+    "options": {
+      "A": "正等邊八角形",
+      "B": "菱形",
+      "C": "正等邊三角形",
+      "D": "圓形。"
+    },
+    "answer": "C",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
+    "id": "114-2-205",
+    "source": "114-2",
+    "type": "multiple_choice",
+    "question": "下列哪一燈號係用以警告車輛駕駛人及行人，表示紅色燈號即將顯 示，屆時將失去通行路權？",
+    "options": {
+      "A": "閃光黃燈",
+      "B": "圓形紅燈",
+      "C": "圓形綠 燈",
+      "D": "圓形黃燈。 二、複選題：20 分（每題 2 分，全部答對該題才予以計分） （ 1.3.4 ） 1.車輛係指非依軌道電力架設，而以原動機行駛之 (1)汽車 (2)人力滑板車 (3)機車 (4)慢車。 第 4 頁，共 5 頁"
+    },
+    "answer": "D",
+    "subject": "道路交通法規",
+    "needs_review": false
+  },
+  {
     "id": "114-3-001",
     "source": "114-3",
     "type": "multiple_choice",
